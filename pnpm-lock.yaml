@@ -18,8 +18,8 @@ importers:
         specifier: ^0.40.0
         version: 0.40.0(astro@6.4.8(@types/node@26.1.2)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.60.4)(supports-color@10.2.2)(terser@5.49.2)(yaml@2.9.1))(supports-color@10.2.2)
       '@pagefind/default-ui':
-        specifier: ^1.5.2
-        version: 1.5.2
+        specifier: ^1.6.0
+        version: 1.6.0
       '@playform/compress':
         specifier: ^0.2.5
         version: 0.2.5(@types/node@26.1.2)(jiti@2.7.0)(rollup@4.60.4)(supports-color@10.2.2)(yaml@2.9.1)
@@ -39,7 +39,7 @@ importers:
         specifier: ^12.2.0
         version: 12.2.0
       sharp:
-        specifier: ^0.35.5
+        specifier: ^0.35.3
         version: 0.35.5(@types/node@26.1.2)
       starlight-announcement:
         specifier: ^1.1.0
@@ -895,8 +895,8 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@pagefind/default-ui@1.5.2':
-    resolution: {integrity: sha512-pm1LMnQg8N2B3n2TnjKlhaFihpz6zTiA4HiGQ6/slKO/+8K9CAU5kcjdSSPgpuk1PMuuN4hxLipUIifnrkl3Sg==}
+  '@pagefind/default-ui@1.6.0':
+    resolution: {integrity: sha512-Wj93IzlLnaYYrMpOYrsqUerzA7+Vrs5Ri1U78hBh3zuKHNVkcjApNo5DUM99MzAam6f437VGG64jDenAObIt+w==}
 
   '@pagefind/freebsd-x64@1.5.2':
     resolution: {integrity: sha512-7EVzo9+0w+2cbe671BtMj10UlNo83I+HrLVLfRxO731svHRJKUfJ/mo05gU14pe9PCfpKNQT8FS3Xc/oDN6pOA==}
@@ -3470,7 +3470,7 @@ snapshots:
       '@astrojs/markdown-remark': 7.3.5(supports-color@10.2.2)
       '@astrojs/mdx': 6.0.3(astro@6.4.8(@types/node@26.1.2)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.60.4)(supports-color@10.2.2)(terser@5.49.2)(yaml@2.9.1))(supports-color@10.2.2)
       '@astrojs/sitemap': 3.7.3
-      '@pagefind/default-ui': 1.5.2
+      '@pagefind/default-ui': 1.6.0
       '@types/hast': 3.0.4
       '@types/js-yaml': 4.0.9
       '@types/mdast': 4.0.4
@@ -4066,7 +4066,7 @@ snapshots:
   '@pagefind/darwin-x64@1.5.2':
     optional: true
 
-  '@pagefind/default-ui@1.5.2': {}
+  '@pagefind/default-ui@1.6.0': {}
 
   '@pagefind/freebsd-x64@1.5.2':
     optional: true
