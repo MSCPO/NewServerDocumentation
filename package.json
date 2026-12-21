@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.5",
-    "@astrojs/sitemap": "^3.7.3",
+    "@astrojs/sitemap": "^3.7.8",
     "@astrojs/starlight": "^0.40.0",
     "@pagefind/default-ui": "^1.5.2",
     "@playform/compress": "^0.2.5",
